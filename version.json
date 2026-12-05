@@ -1,11 +1,11 @@
 {
-  "version": "0.24.0",
-  "tag": "v0.24.0",
-  "published_at": "2026-11-29T21:36:49Z",
-  "release_notes": "### 新功能\n- 对局浮窗新增「命运之武器」标签页（海克斯大乱斗）：本英雄带该强化时第一件传说装备选什么\n- 腾讯服务器可切换登录方式：官方启动器 / WeGame（设置 → 通用 → 游戏客户端）\n\n### 优化\n- 浮窗相关的开关集中到 设置 → 游戏 →「浮窗」\n- 降低长时间运行时的内存占用\n- 减少对局期间的后台重复请求\n\n### 修复\n- 修复四张海克斯同时出现时，第四张显示的是第三张的数据\n- 修复进入对局时 OP.GG 连接失败会导致整局没有海克斯识别\n\n### 其他\n- 移除快捷键调试面板\n- 代码质量与稳定性优化\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.0_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.0_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.0_portable_x64.zip`, extract and run\n",
+  "version": "0.24.1",
+  "tag": "v0.24.1",
+  "published_at": "2026-12-05T21:23:29Z",
+  "release_notes": "### 新功能\n- 房间页显示本人所在的红蓝方（选人、加载、对局中均可见）\n\n### 优化\n- 选人客户端浮窗的推荐面板收起后只剩一个按钮，不再遮挡画面\n\n### 修复\n- 修复选中海克斯后的出装推荐弹窗不显示\n- 海斗出装推荐不再重复推荐百分比穿透装备（多米尼克、黑切、界弓、虚空之杖等已有一件后不再推荐其余）\n\n### 其他\n- 代码质量与稳定性优化\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.1_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.1_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.1_portable_x64.zip`, extract and run\n",
   "download": {
-    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.0/Futaba_v0.24.0_x64_installer.exe",
-    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.0/Futaba_v0.24.0_portable_x64.exe",
-    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.0/Futaba_v0.24.0_portable_x64.zip"
+    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.1/Futaba_v0.24.1_x64_installer.exe",
+    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.1/Futaba_v0.24.1_portable_x64.exe",
+    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.1/Futaba_v0.24.1_portable_x64.zip"
   }
 }

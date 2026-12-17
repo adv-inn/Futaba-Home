@@ -1,11 +1,11 @@
 {
-  "version": "0.24.1",
-  "tag": "v0.24.1",
-  "published_at": "2026-12-05T21:23:29Z",
-  "release_notes": "### 新功能\n- 房间页显示本人所在的红蓝方（选人、加载、对局中均可见）\n\n### 优化\n- 选人客户端浮窗的推荐面板收起后只剩一个按钮，不再遮挡画面\n\n### 修复\n- 修复选中海克斯后的出装推荐弹窗不显示\n- 海斗出装推荐不再重复推荐百分比穿透装备（多米尼克、黑切、界弓、虚空之杖等已有一件后不再推荐其余）\n\n### 其他\n- 代码质量与稳定性优化\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.1_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.1_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.1_portable_x64.zip`, extract and run\n",
+  "version": "0.24.2",
+  "tag": "v0.24.2",
+  "published_at": "2026-12-17T06:04:24Z",
+  "release_notes": "### 优化\n- 启动 Futaba 时如果已在选人或对局中，自动切到房间页\n\n### 修复\n- 海克斯搭配推荐不再出现当前英雄刷不到的强化\n\n### 其他\n- 代码质量与稳定性优化\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.2_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.2_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.2_portable_x64.zip`, extract and run\n",
   "download": {
-    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.1/Futaba_v0.24.1_x64_installer.exe",
-    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.1/Futaba_v0.24.1_portable_x64.exe",
-    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.1/Futaba_v0.24.1_portable_x64.zip"
+    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.2/Futaba_v0.24.2_x64_installer.exe",
+    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.2/Futaba_v0.24.2_portable_x64.exe",
+    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.2/Futaba_v0.24.2_portable_x64.zip"
   }
 }

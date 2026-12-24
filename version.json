@@ -1,11 +1,11 @@
 {
-  "version": "0.24.3",
-  "tag": "v0.24.3",
-  "published_at": "2026-12-24T08:19:10Z",
-  "release_notes": "### 修复\n- 修复海克斯大乱斗数据（aramkit）偶发 JSON 解析失败的问题（启用响应自动解压、异常非 JSON 响应重试与并发请求去重）\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.3_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.3_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.3_portable_x64.zip`, extract and run\n",
+  "version": "0.24.4",
+  "tag": "v0.24.4",
+  "published_at": "2026-12-24T12:49:17Z",
+  "release_notes": "### 修复\n\n- 修复了海克斯大乱斗下无法正常获取数据的问题\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.4_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.4_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.4_portable_x64.zip`, extract and run\n",
   "download": {
-    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.3/Futaba_v0.24.3_x64_installer.exe",
-    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.3/Futaba_v0.24.3_portable_x64.exe",
-    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.3/Futaba_v0.24.3_portable_x64.zip"
+    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.4/Futaba_v0.24.4_x64_installer.exe",
+    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.4/Futaba_v0.24.4_portable_x64.exe",
+    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.4/Futaba_v0.24.4_portable_x64.zip"
   }
 }

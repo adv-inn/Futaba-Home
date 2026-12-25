@@ -1,11 +1,11 @@
 {
-  "version": "0.24.5",
-  "notes": "See https://github.com/adv-inn/futaba/releases/tag/v0.24.5",
-  "pub_date": "2026-12-24T13:28:02Z",
+  "version": "0.24.6",
+  "notes": "See https://github.com/adv-inn/futaba/releases/tag/v0.24.6",
+  "pub_date": "2026-12-25T14:39:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVkVXUHlOaTJ3SWRjKytXYlhCemNJOVVLZTI2Slo3M1k4R0ZRYm5NcVlkRnp0SFdYR1ZjQkZJeldGTE5EQUU1Z0h0dGpHU3Y1czlUMHBxcC9aSEpRSGJLRm5ZVjRkL1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4ODc5CWZpbGU6RnV0YWJhXzAuMjQuNV94NjQtc2V0dXAubnNpcy56aXAJdmVyc2lvbjowLjI0LjUKZWU2bkZhVkdpaDdUaDlzOHZLU25tY3Y1QXRPT2pTaWwreDlka3NXdmdaa2pEdXNaekp6TXkxUXQ0UitVQ2tZMzhFbGVqNTJ4YjJJRjZubXdzNThDRFE9PQo=",
-      "url": "https://github.com/adv-inn/futaba/releases/download/v0.24.5/Futaba_v0.24.5_x64_installer.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVkVXUHlOaTJ3SVZYTWI4WW9vS2dlZlN5MVFDZDNxWjZQME5PZUs3YkU1OHowVzVkMVVtNkRNU015YzJJTHVueHFNd1duQUxKV2hGZHQ0aTRkMVJPVUdsZCs4SHlWaUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA5NTgwCWZpbGU6RnV0YWJhXzAuMjQuNl94NjQtc2V0dXAubnNpcy56aXAJdmVyc2lvbjowLjI0LjYKSVV4aXpWWkd5ZzFnWFJsSVdwL1VjVU5GMEc4TTJCeitLRkJWbysyaDdRa05EdmFyNlpOelRHZ2p2Zld5NlIyYlZaTVAvMXhIOVdlWVNDd0JuVzZ4REE9PQo=",
+      "url": "https://github.com/adv-inn/futaba/releases/download/v0.24.6/Futaba_v0.24.6_x64_installer.nsis.zip"
     }
   }
 }

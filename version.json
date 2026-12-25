@@ -1,11 +1,11 @@
 {
-  "version": "0.24.5",
-  "tag": "v0.24.5",
-  "published_at": "2026-12-24T13:28:38Z",
-  "release_notes": "### 优化\n\n- 优化代码\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.5_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.5_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.5_portable_x64.zip`, extract and run\n",
+  "version": "0.24.6",
+  "tag": "v0.24.6",
+  "published_at": "2026-12-25T14:40:29Z",
+  "release_notes": "我们注意到很多用户并没有使用到我们真正优秀的功能,所以调整为默认使用管理员模式启动.这样我们可以保证我们的工具是工作正常的.我们遇到过许多用户无法正常识别海克斯均是因为没有调整全屏窗口导致的.\n\n## 📥 Installation\n\n### Windows\n- **Installer**: Download `Futaba_v0.24.6_x64_installer.exe` and install\n- **Portable EXE**: Download `Futaba_v0.24.6_portable_x64.exe` directly\n- **Portable ZIP**: Download `Futaba_v0.24.6_portable_x64.zip`, extract and run\n",
   "download": {
-    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.5/Futaba_v0.24.5_x64_installer.exe",
-    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.5/Futaba_v0.24.5_portable_x64.exe",
-    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.5/Futaba_v0.24.5_portable_x64.zip"
+    "installer": "https://github.com/adv-inn/futaba/releases/download/v0.24.6/Futaba_v0.24.6_x64_installer.exe",
+    "portable_exe": "https://github.com/adv-inn/futaba/releases/download/v0.24.6/Futaba_v0.24.6_portable_x64.exe",
+    "portable_zip": "https://github.com/adv-inn/futaba/releases/download/v0.24.6/Futaba_v0.24.6_portable_x64.zip"
   }
 }
